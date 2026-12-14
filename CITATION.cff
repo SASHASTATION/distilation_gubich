@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite this software. Cite UniTSA when using the historical UniTSA adapters."
+title: "Traffic Distillation"
+type: software
+authors:
+  - name: "alexsandrgubich"
+license: MIT
+abstract: "PPO traffic signal control in SUMO, policy distillation with KD and DAgger, and float32 student deployment on ESP32-WROOM-32. Includes historical UniTSA experiments."
+references:
+  - type: article
+    title: "UniTSA: A Universal Reinforcement Learning Framework for V2X Traffic Signal Control"
+    authors:
+      - family-names: Wang
+        given-names: Maonan
+      - family-names: Xiong
+        given-names: Xi
+      - family-names: Kan
+        given-names: Yuheng
+      - family-names: Xu
+        given-names: Chengcheng
+      - family-names: Pun
+        given-names: Man-On
+    journal: "IEEE Transactions on Vehicular Technology"
+    year: 2024
+    volume: "73"
+    issue: "10"
+    start: "14354"
+    end: "14369"
+    doi: "10.1109/TVT.2024.3403879"

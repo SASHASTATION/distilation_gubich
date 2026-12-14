@@ -1,0 +1,23 @@
+teacher_checkpoint = "../../checkpoints/teacher_scratch/large-study/selected_teacher.zip"
+teacher_sha256 = "6536f5362b94bb8c701dd4643bd9c0f963fe2d41245c08478c7dca9f8a3c269e"
+training_seed = 2027
+torch_threads = 2
+train_seeds = [1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010,
+               1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020,
+               1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030,
+               1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039, 1040]
+validation_seeds = [1101, 1102, 1103, 1104, 1105]
+test_seeds = [1201, 1202, 1203, 1204, 1205, 1206, 1207, 1208, 1209, 1210]
+hidden = [32, 16]
+rounds = 2
+epochs_per_round = 100
+validation_interval = 5
+min_epochs_per_round = 20
+patience = 8
+relative_min_delta = 0.002
+batch_size = 256
+learning_rate = 0.001
+weight_decay = 0.00001
+temperature = 2.0
+soft_weight = 0.8
+exploration_epsilon = 0.15

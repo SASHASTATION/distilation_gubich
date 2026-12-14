@@ -1,0 +1,28 @@
+training_seed = 7
+train_seeds = [201, 202, 203, 204, 205, 206]
+validation_seeds = [301, 302]
+test_seeds = [401, 402, 403]
+feature_version = "next_phase_v2"
+total_timesteps = 16384
+checkpoint_interval = 4096
+
+[ppo]
+learning_rate = 0.0001
+n_steps = 512
+batch_size = 128
+n_epochs = 4
+ent_coef = 0.03
+clip_range = 0.1
+gamma = 0.99
+
+[reward]
+stopped_weight = 1.0
+pending_insertion_weight = 1.0
+running_weight = 0.1
+cost_scale = 50.0
+arrival_rate_bonus = 0.2
+terminal_backlog_scale = 50.0
+
+[selection]
+unfinished_penalty_seconds = 60.0
+criterion = "mean(system_vehicle_seconds / scheduled_due + 60 * unfinished_fraction)"

@@ -1,0 +1,9 @@
+# Первый прогон готового teacher на одном сценарии авторов UniTSA.
+name = "unitsa_teacher"
+scenario = "test_four_34"
+tls_id = "J1"
+sumocfg = "test_four_34.sumocfg"
+network = "4phases.net.xml"
+route = "0.rou.xml"
+seconds = 600
+seed = 42

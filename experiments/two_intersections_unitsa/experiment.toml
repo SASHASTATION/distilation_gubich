@@ -1,0 +1,17 @@
+name = "two_intersections_unitsa"
+network = "network.net.xml"
+routes = "routes.rou.xml"
+trips = "trips.trips.xml"
+additional = ["detectors.add.xml"]
+sumocfg = "scenario.sumocfg"
+reference = "../../results/two_intersections_unitsa/reference"
+results = "../../results/two_intersections_unitsa"
+
+[simulation]
+steps = 600
+seed = 42
+expected_traffic_lights = 2
+
+[teacher]
+tls_ids = ["A0", "B0"]
+observation_shape = [5, 12, 7]

@@ -1,0 +1,23 @@
+# Exact multiples of the 512-transition PPO rollout: approximately 1M / 50K / 10K.
+training_seeds = [31, 47, 63, 79, 97]
+train_seeds = [801, 802, 803, 804, 805, 806, 807, 808, 809, 810]
+validation_seeds = [851, 852, 853, 854, 855]
+test_seeds = [901, 902, 903, 904, 905, 906, 907, 908, 909, 910]
+total_timesteps = 1000448
+checkpoint_interval = 50176
+save_interval = 10240
+torch_threads = 2
+
+[ppo]
+learning_rate = 0.0003
+n_steps = 256
+batch_size = 128
+n_epochs = 5
+gamma = 0.99
+gae_lambda = 0.95
+ent_coef = 0.02
+clip_range = 0.2
+
+[architecture]
+actor = [256, 256]
+critic = [256, 256]

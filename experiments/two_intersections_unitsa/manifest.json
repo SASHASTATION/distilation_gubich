@@ -1,0 +1,63 @@
+{
+  "generator": "traffic_distillation.simulation.prepare_unitsa",
+  "seed": 42,
+  "vehicle_count": 1800,
+  "departure_period_seconds": 2.0,
+  "demand_end_seconds": 3600.0,
+  "sumo_version": "Eclipse SUMO netgenerate 1.29.0",
+  "network_arguments": [
+    "--grid",
+    "--grid.x-number",
+    "2",
+    "--grid.y-number",
+    "1",
+    "--grid.length",
+    "300",
+    "--grid.attach-length",
+    "200",
+    "--default.lanenumber",
+    "2",
+    "--tls.guess",
+    "--no-turnarounds",
+    "--seed",
+    "42"
+  ],
+  "tls_ids": [
+    "A0",
+    "B0"
+  ],
+  "movement_ids": {
+    "A0": [
+      "B0A0--l",
+      "B0A0--r",
+      "B0A0--s",
+      "bottom0A0--l",
+      "bottom0A0--r",
+      "bottom0A0--s",
+      "left0A0--l",
+      "left0A0--r",
+      "left0A0--s",
+      "top0A0--l",
+      "top0A0--r",
+      "top0A0--s"
+    ],
+    "B0": [
+      "A0B0--l",
+      "A0B0--r",
+      "A0B0--s",
+      "bottom1B0--l",
+      "bottom1B0--r",
+      "bottom1B0--s",
+      "right0B0--l",
+      "right0B0--r",
+      "right0B0--s",
+      "top1B0--l",
+      "top1B0--r",
+      "top1B0--s"
+    ]
+  },
+  "detector_count": 16,
+  "max_detector_length_m": 200.0,
+  "routes_crossing_both_intersections": 1078,
+  "demand_policy": "Balanced boundary origins; random distinct exit boundary; no U-turns"
+}

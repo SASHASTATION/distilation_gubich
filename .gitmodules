@@ -1,0 +1,6 @@
+[submodule "Universal-Light"]
+	path = third_party/Universal-Light
+	url = https://github.com/wmn7/Universal-Light.git
+[submodule "TransSimHub"]
+	path = third_party/TransSimHub
+	url = https://github.com/Traffic-Alpha/TransSimHub.git

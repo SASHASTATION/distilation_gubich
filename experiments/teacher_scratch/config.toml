@@ -1,0 +1,20 @@
+training_seed = 17
+train_seeds = [601, 602, 603]
+validation_seeds = [611]
+test_seeds = [621, 622]
+total_timesteps = 32768
+checkpoint_interval = 8192
+
+[ppo]
+learning_rate = 0.0003
+n_steps = 256
+batch_size = 128
+n_epochs = 5
+gamma = 0.99
+gae_lambda = 0.95
+ent_coef = 0.02
+clip_range = 0.2
+
+[architecture]
+actor = [256, 256]
+critic = [256, 256]

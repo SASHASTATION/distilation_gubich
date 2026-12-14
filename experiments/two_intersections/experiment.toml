@@ -1,0 +1,11 @@
+name = "two_intersections"
+network = "network.net.xml"
+routes = "routes.rou.xml"
+trips = "trips.trips.xml"
+reference = "../../results/two_intersections/reference"
+results = "../../results/two_intersections"
+
+[simulation]
+steps = 600
+seed = 42
+expected_traffic_lights = 2

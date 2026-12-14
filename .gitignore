@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.pytest_cache/
+.cache/
+outputs/
+runs/
+*.mp4
+network.png
+*.egg-info/
+build/
+dist/
+checkpoints/*
+!checkpoints/README.md
+results/*/runs/
+results/*/figures/
+results/*/videos/
+results/*/comparisons/
+results/student_videos/
+submission-*.zip
+
+# Code-only publication: keep generated artifacts out of Git.
+results/

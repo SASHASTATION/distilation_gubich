@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+  <laneAreaDetector id="e2det--A0--B0A0--B0A0_0--rs" lane="B0A0_0" pos="79.20" length="200.00" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--A0--B0A0--B0A0_1--ls" lane="B0A0_1" pos="79.20" length="200.00" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--A0--bottom0A0--bottom0A0_0--rs" lane="bottom0A0_0" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--A0--bottom0A0--bottom0A0_1--ls" lane="bottom0A0_1" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--A0--left0A0--left0A0_0--rs" lane="left0A0_0" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--A0--left0A0--left0A0_1--ls" lane="left0A0_1" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--A0--top0A0--top0A0_0--rs" lane="top0A0_0" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--A0--top0A0--top0A0_1--ls" lane="top0A0_1" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--B0--A0B0--A0B0_0--rs" lane="A0B0_0" pos="79.20" length="200.00" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--B0--A0B0--A0B0_1--ls" lane="A0B0_1" pos="79.20" length="200.00" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--B0--bottom1B0--bottom1B0_0--rs" lane="bottom1B0_0" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--B0--bottom1B0--bottom1B0_1--ls" lane="bottom1B0_1" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--B0--right0B0--right0B0_0--rs" lane="right0B0_0" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--B0--right0B0--right0B0_1--ls" lane="right0B0_1" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--B0--top1B0--top1B0_0--rs" lane="top1B0_0" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2det--B0--top1B0--top1B0_1--ls" lane="top1B0_1" pos="0.00" length="189.60" freq="60" file="e2.output.xml" friendlyPos="true" />
+</additional>

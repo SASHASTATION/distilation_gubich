@@ -1,0 +1,33 @@
+{
+  "checkpoint": "best.pt",
+  "checkpoint_sha256": "c71805f173c918142f91b1c70df5040a0d306d9e128b816ba0503092cfd63530",
+  "epoch": 100,
+  "teacher_sha256": "6536f5362b94bb8c701dd4643bd9c0f963fe2d41245c08478c7dca9f8a3c269e",
+  "feature_version": "scratch_lane_v1",
+  "architecture": [
+    29,
+    32,
+    16,
+    2
+  ],
+  "activations": [
+    "ReLU",
+    "ReLU",
+    "linear"
+  ],
+  "dtype": "float32",
+  "parameters": 1522,
+  "parameter_bytes": 6088,
+  "layout": "out_features,in_features",
+  "action": "index of largest output; ties select 0",
+  "header_sha256": "5ecbc42ec8494ba8a617a649e152c6c892dd3e1fcbc805d7dab477fae61befce",
+  "source_tensor_order": [
+    "network.0.weight",
+    "network.0.bias",
+    "network.2.weight",
+    "network.2.bias",
+    "network.4.weight",
+    "network.4.bias"
+  ],
+  "golden_cases": 3
+}
