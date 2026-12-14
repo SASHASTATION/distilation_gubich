@@ -15,6 +15,17 @@ build/
 dist/
 checkpoints/*
 !checkpoints/README.md
+!checkpoints/teacher_scratch/
+checkpoints/teacher_scratch/*
+!checkpoints/teacher_scratch/large-study/
+checkpoints/teacher_scratch/large-study/*
+!checkpoints/teacher_scratch/large-study/selected_teacher.zip
+!checkpoints/teacher_scratch/large-study/selected_teacher.json
+!checkpoints/student/
+checkpoints/student/*
+!checkpoints/student/student-mlp/
+checkpoints/student/student-mlp/*
+!checkpoints/student/student-mlp/best.pt
 results/*/runs/
 results/*/figures/
 results/*/videos/
@@ -22,5 +33,5 @@ results/*/comparisons/
 results/student_videos/
 submission-*.zip
 
-# Code-only publication: keep generated artifacts out of Git.
+# Publication: keep generated results out of Git; selected weights are allowed above.
 results/

@@ -1,12 +1,24 @@
 # Собственные веса
 
+В Git включены только выбранные модели:
+
+- `teacher_scratch/large-study/selected_teacher.zip` — PPO teacher, seed 31, шаг 752640;
+- `teacher_scratch/large-study/selected_teacher.json` — метаданные выбора и SHA-256 teacher;
+- `student/student-mlp/best.pt` — student, epoch 100, MLP 29–32–16–2.
+
+Файлы скопированы без изменения из исходного проекта. Абсолютный путь в JSON
+teacher фиксирует историческое место обучения; для загрузки использовать путь
+`checkpoints/teacher_scratch/large-study/selected_teacher.zip` текущего checkout.
+Промежуточные веса остаются исключены из Git. Далее описано содержимое полного
+архива экспериментов, которое не целиком включено в Git.
+
 `student/student-mlp/` — начальные, лучшие, финальные и контрольные веса
 компактного student; здесь же фиксированная копия teacher и float32 exports.
 `last.pt` содержит Adam и состояние обучения для продолжения.
 [Дистилляция](../experiments/distillation/README.md).
 
 Здесь сохранены checkpoint student и собственных обученных моделей.
-Веса и экспортированные бинарные файлы исключены из Git; рядом с каждым
+Промежуточные веса и экспортированные бинарные файлы исключены из Git; рядом с каждым
 экспериментом нужно сохранять конфигурацию, seed и ссылку на исходный commit.
 Исходный teacher уже находится в
 `third_party/Universal-Light/save_models/last_rl_model.zip`.

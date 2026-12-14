@@ -1,0 +1,67 @@
+{
+  "feature_version": "scratch_lane_v1",
+  "from_scratch": true,
+  "training_seed": 31,
+  "steps": 752640,
+  "validation_score": 13.777966666666671,
+  "sha256": "6536f5362b94bb8c701dd4643bd9c0f963fe2d41245c08478c7dca9f8a3c269e",
+  "checkpoint": "/Users/alexsandrgubich/Documents/Проекты/Университет/Ускорение и дистиляция/traffic-distillation/checkpoints/teacher_scratch/large-study/selected_teacher.zip",
+  "test_used_for_selection": false,
+  "per_seed": [
+    {
+      "training_seed": 31,
+      "steps": 1000448,
+      "episodes": 4167,
+      "actor_changed": true,
+      "actor_sha256": "67e65352deee6ff284639d755e5110fb26f349ea7c9f55961b9f1583592966c9",
+      "best_steps": 752640,
+      "validation_score": 13.777966666666671,
+      "best_sha256": "6536f5362b94bb8c701dd4643bd9c0f963fe2d41245c08478c7dca9f8a3c269e",
+      "last_sha256": "d3c1259086513960fc5a8d2566bb6548385e45eb8770c309c24ee40a95849dec"
+    },
+    {
+      "training_seed": 47,
+      "steps": 1000448,
+      "episodes": 4167,
+      "actor_changed": true,
+      "actor_sha256": "998884481aaecba22b4bd650a1cb44d373bd87bff138c779c25407ce7abcc4a2",
+      "best_steps": 451584,
+      "validation_score": 13.98976666666667,
+      "best_sha256": "e5f068f96267ba487f022398bb1d2ea5fc2184d4656f8cf6828d271b000acc44",
+      "last_sha256": "8dd9aef76e7387e95dd7a5209505e0328d6195625a747d85b9738d06ba52bec6"
+    },
+    {
+      "training_seed": 63,
+      "steps": 1000448,
+      "episodes": 4167,
+      "actor_changed": true,
+      "actor_sha256": "bf9187fd9584207155dd4bbdd6eaaff8827e2571f8abfce3fc9e23ddc949ff77",
+      "best_steps": 652288,
+      "validation_score": 13.801600000000006,
+      "best_sha256": "870a5faba703590cc72a98a04b85d3b2eead423ca1c13e5a18be182af99a9bb5",
+      "last_sha256": "88d3c594d7d69b7ff77cfdc37c83cd3ea4493b000b115210f8b4a11bc2269996"
+    },
+    {
+      "training_seed": 79,
+      "steps": 1000448,
+      "episodes": 4167,
+      "actor_changed": true,
+      "actor_sha256": "0e2b2529beea07f2514b9f5a7dec862074fa1c24d0b850de6516ac7b6e50756d",
+      "best_steps": 501760,
+      "validation_score": 13.99995,
+      "best_sha256": "13535be131fd829e0387ee774d64a7f630776ec373cf91ea8c1edee7f21c3ade",
+      "last_sha256": "bd3e81f99ad5b800ca457926a589d6755d276a47eb0ef94ad6e4bb9d70a2d311"
+    },
+    {
+      "training_seed": 97,
+      "steps": 1000448,
+      "episodes": 4167,
+      "actor_changed": true,
+      "actor_sha256": "d37c4e739346a808b0f5824f77771859acaecf8caac49dcc2b7c12e58ea6ad20",
+      "best_steps": 501760,
+      "validation_score": 14.329333333333333,
+      "best_sha256": "fed792b428f16251d98b956b5f5f4ed898fef595a676f5ec08b69b035bf9f63a",
+      "last_sha256": "f253604ecb10b961de640780b0da41aa543129776724e779cc2bc9cfda2d421b"
+    }
+  ]
+}
